@@ -1,0 +1,666 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		788B41B32E7D026C00F59406 /* CustomToolBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788B41B22E7D026C00F59406 /* CustomToolBar.swift */; };
+		788B41B62E91722C00F59406 /* WellcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788B41B52E91722C00F59406 /* WellcomeView.swift */; };
+		78D641202E7B702D00A87162 /* aQuaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D6411C2E7B702D00A87162 /* aQuaApp.swift */; };
+		78D641212E7B702D00A87162 /* aQuaHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D6411D2E7B702D00A87162 /* aQuaHomeView.swift */; };
+		78D641222E7B702D00A87162 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 78D6411E2E7B702D00A87162 /* Assets.xcassets */; };
+		78D641252E7B703000A87162 /* aQuaTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D641232E7B703000A87162 /* aQuaTests.swift */; };
+		78D641292E7B703300A87162 /* aQuaUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D641262E7B703300A87162 /* aQuaUITests.swift */; };
+		78D6412A2E7B703300A87162 /* aQuaUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D641272E7B703300A87162 /* aQuaUITestsLaunchTests.swift */; };
+		78D641302E7B719200A87162 /* WaterProgressBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D6412F2E7B719200A87162 /* WaterProgressBarView.swift */; };
+		78D641322E7B724200A87162 /* AddWaterButtonsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D641312E7B724200A87162 /* AddWaterButtonsView.swift */; };
+		78D641342E7B72AE00A87162 /* CustomWaterInputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D641332E7B72AE00A87162 /* CustomWaterInputView.swift */; };
+		78D641362E7B91E800A87162 /* NavigationBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D641352E7B91E800A87162 /* NavigationBarView.swift */; };
+		78D641392E7B93D900A87162 /* StaticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D641382E7B93D900A87162 /* StaticsView.swift */; };
+		78D6413C2E7B94A200A87162 /* HistoricView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D6413B2E7B94A200A87162 /* HistoricView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		78D641002E7B642500A87162 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 78D640EA2E7B642300A87162 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 78D640F12E7B642300A87162;
+			remoteInfo = aQua;
+		};
+		78D6410A2E7B642500A87162 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 78D640EA2E7B642300A87162 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 78D640F12E7B642300A87162;
+			remoteInfo = aQua;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		788B41B22E7D026C00F59406 /* CustomToolBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomToolBar.swift; sourceTree = "<group>"; };
+		788B41B52E91722C00F59406 /* WellcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WellcomeView.swift; sourceTree = "<group>"; };
+		78D640F22E7B642300A87162 /* aQua.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = aQua.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		78D640FF2E7B642500A87162 /* aQuaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = aQuaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		78D641092E7B642500A87162 /* aQuaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = aQuaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		78D6411C2E7B702D00A87162 /* aQuaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = aQuaApp.swift; sourceTree = "<group>"; };
+		78D6411D2E7B702D00A87162 /* aQuaHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = aQuaHomeView.swift; sourceTree = "<group>"; };
+		78D6411E2E7B702D00A87162 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		78D641232E7B703000A87162 /* aQuaTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = aQuaTests.swift; sourceTree = "<group>"; };
+		78D641262E7B703300A87162 /* aQuaUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = aQuaUITests.swift; sourceTree = "<group>"; };
+		78D641272E7B703300A87162 /* aQuaUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = aQuaUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		78D6412F2E7B719200A87162 /* WaterProgressBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaterProgressBarView.swift; sourceTree = "<group>"; };
+		78D641312E7B724200A87162 /* AddWaterButtonsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddWaterButtonsView.swift; sourceTree = "<group>"; };
+		78D641332E7B72AE00A87162 /* CustomWaterInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomWaterInputView.swift; sourceTree = "<group>"; };
+		78D641352E7B91E800A87162 /* NavigationBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationBarView.swift; sourceTree = "<group>"; };
+		78D641382E7B93D900A87162 /* StaticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StaticsView.swift; sourceTree = "<group>"; };
+		78D6413B2E7B94A200A87162 /* HistoricView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoricView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		78D640EF2E7B642300A87162 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		78D640FC2E7B642500A87162 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		78D641062E7B642500A87162 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		788B41B42E91721300F59406 /* Wellcome */ = {
+			isa = PBXGroup;
+			children = (
+				788B41B52E91722C00F59406 /* WellcomeView.swift */,
+			);
+			path = Wellcome;
+			sourceTree = "<group>";
+		};
+		78D640E92E7B642300A87162 = {
+			isa = PBXGroup;
+			children = (
+				78D6411F2E7B702D00A87162 /* aQua */,
+				78D641242E7B703000A87162 /* aQuaTests */,
+				78D641282E7B703300A87162 /* aQuaUITests */,
+				78D640F32E7B642300A87162 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		78D640F32E7B642300A87162 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				78D640F22E7B642300A87162 /* aQua.app */,
+				78D640FF2E7B642500A87162 /* aQuaTests.xctest */,
+				78D641092E7B642500A87162 /* aQuaUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		78D6411F2E7B702D00A87162 /* aQua */ = {
+			isa = PBXGroup;
+			children = (
+				78D6412E2E7B706A00A87162 /* Utils */,
+				78D6412B2E7B703D00A87162 /* scene */,
+			);
+			path = aQua;
+			sourceTree = "<group>";
+		};
+		78D641242E7B703000A87162 /* aQuaTests */ = {
+			isa = PBXGroup;
+			children = (
+				78D641232E7B703000A87162 /* aQuaTests.swift */,
+			);
+			path = aQuaTests;
+			sourceTree = "<group>";
+		};
+		78D641282E7B703300A87162 /* aQuaUITests */ = {
+			isa = PBXGroup;
+			children = (
+				78D641262E7B703300A87162 /* aQuaUITests.swift */,
+				78D641272E7B703300A87162 /* aQuaUITestsLaunchTests.swift */,
+			);
+			path = aQuaUITests;
+			sourceTree = "<group>";
+		};
+		78D6412B2E7B703D00A87162 /* scene */ = {
+			isa = PBXGroup;
+			children = (
+				788B41B42E91721300F59406 /* Wellcome */,
+				78D6413A2E7B945700A87162 /* Historic */,
+				78D641372E7B93C500A87162 /* Statics */,
+				78D6412C2E7B704D00A87162 /* Home */,
+			);
+			path = scene;
+			sourceTree = "<group>";
+		};
+		78D6412C2E7B704D00A87162 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				78D6412D2E7B705900A87162 /* View */,
+				78D6411C2E7B702D00A87162 /* aQuaApp.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		78D6412D2E7B705900A87162 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				78D6411D2E7B702D00A87162 /* aQuaHomeView.swift */,
+				78D6412F2E7B719200A87162 /* WaterProgressBarView.swift */,
+				78D641312E7B724200A87162 /* AddWaterButtonsView.swift */,
+				78D641332E7B72AE00A87162 /* CustomWaterInputView.swift */,
+				78D641352E7B91E800A87162 /* NavigationBarView.swift */,
+				788B41B22E7D026C00F59406 /* CustomToolBar.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		78D6412E2E7B706A00A87162 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				78D6411E2E7B702D00A87162 /* Assets.xcassets */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		78D641372E7B93C500A87162 /* Statics */ = {
+			isa = PBXGroup;
+			children = (
+				78D641382E7B93D900A87162 /* StaticsView.swift */,
+			);
+			path = Statics;
+			sourceTree = "<group>";
+		};
+		78D6413A2E7B945700A87162 /* Historic */ = {
+			isa = PBXGroup;
+			children = (
+				78D6413B2E7B94A200A87162 /* HistoricView.swift */,
+			);
+			path = Historic;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		78D640F12E7B642300A87162 /* aQua */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 78D641132E7B642500A87162 /* Build configuration list for PBXNativeTarget "aQua" */;
+			buildPhases = (
+				78D640EE2E7B642300A87162 /* Sources */,
+				78D640EF2E7B642300A87162 /* Frameworks */,
+				78D640F02E7B642300A87162 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = aQua;
+			packageProductDependencies = (
+			);
+			productName = aQua;
+			productReference = 78D640F22E7B642300A87162 /* aQua.app */;
+			productType = "com.apple.product-type.application";
+		};
+		78D640FE2E7B642500A87162 /* aQuaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 78D641162E7B642500A87162 /* Build configuration list for PBXNativeTarget "aQuaTests" */;
+			buildPhases = (
+				78D640FB2E7B642500A87162 /* Sources */,
+				78D640FC2E7B642500A87162 /* Frameworks */,
+				78D640FD2E7B642500A87162 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				78D641012E7B642500A87162 /* PBXTargetDependency */,
+			);
+			name = aQuaTests;
+			packageProductDependencies = (
+			);
+			productName = aQuaTests;
+			productReference = 78D640FF2E7B642500A87162 /* aQuaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		78D641082E7B642500A87162 /* aQuaUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 78D641192E7B642500A87162 /* Build configuration list for PBXNativeTarget "aQuaUITests" */;
+			buildPhases = (
+				78D641052E7B642500A87162 /* Sources */,
+				78D641062E7B642500A87162 /* Frameworks */,
+				78D641072E7B642500A87162 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				78D6410B2E7B642500A87162 /* PBXTargetDependency */,
+			);
+			name = aQuaUITests;
+			packageProductDependencies = (
+			);
+			productName = aQuaUITests;
+			productReference = 78D641092E7B642500A87162 /* aQuaUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		78D640EA2E7B642300A87162 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					78D640F12E7B642300A87162 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					78D640FE2E7B642500A87162 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 78D640F12E7B642300A87162;
+					};
+					78D641082E7B642500A87162 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 78D640F12E7B642300A87162;
+					};
+				};
+			};
+			buildConfigurationList = 78D640ED2E7B642300A87162 /* Build configuration list for PBXProject "aQua" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 78D640E92E7B642300A87162;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 78D640F32E7B642300A87162 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				78D640F12E7B642300A87162 /* aQua */,
+				78D640FE2E7B642500A87162 /* aQuaTests */,
+				78D641082E7B642500A87162 /* aQuaUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		78D640F02E7B642300A87162 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				78D641222E7B702D00A87162 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		78D640FD2E7B642500A87162 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		78D641072E7B642500A87162 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		78D640EE2E7B642300A87162 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				78D641202E7B702D00A87162 /* aQuaApp.swift in Sources */,
+				78D641212E7B702D00A87162 /* aQuaHomeView.swift in Sources */,
+				78D641362E7B91E800A87162 /* NavigationBarView.swift in Sources */,
+				78D641322E7B724200A87162 /* AddWaterButtonsView.swift in Sources */,
+				788B41B62E91722C00F59406 /* WellcomeView.swift in Sources */,
+				78D641392E7B93D900A87162 /* StaticsView.swift in Sources */,
+				788B41B32E7D026C00F59406 /* CustomToolBar.swift in Sources */,
+				78D6413C2E7B94A200A87162 /* HistoricView.swift in Sources */,
+				78D641302E7B719200A87162 /* WaterProgressBarView.swift in Sources */,
+				78D641342E7B72AE00A87162 /* CustomWaterInputView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		78D640FB2E7B642500A87162 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				78D641252E7B703000A87162 /* aQuaTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		78D641052E7B642500A87162 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				78D641292E7B703300A87162 /* aQuaUITests.swift in Sources */,
+				78D6412A2E7B703300A87162 /* aQuaUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		78D641012E7B642500A87162 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 78D640F12E7B642300A87162 /* aQua */;
+			targetProxy = 78D641002E7B642500A87162 /* PBXContainerItemProxy */;
+		};
+		78D6410B2E7B642500A87162 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 78D640F12E7B642300A87162 /* aQua */;
+			targetProxy = 78D6410A2E7B642500A87162 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		78D641112E7B642500A87162 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		78D641122E7B642500A87162 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		78D641142E7B642500A87162 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J244A9A256;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.decoDev.org.aQua;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		78D641152E7B642500A87162 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J244A9A256;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.decoDev.org.aQua;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		78D641172E7B642500A87162 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.decoDev.org.aQuaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/aQua.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/aQua";
+			};
+			name = Debug;
+		};
+		78D641182E7B642500A87162 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.decoDev.org.aQuaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/aQua.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/aQua";
+			};
+			name = Release;
+		};
+		78D6411A2E7B642500A87162 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.decoDev.org.aQuaUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = aQua;
+			};
+			name = Debug;
+		};
+		78D6411B2E7B642500A87162 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.decoDev.org.aQuaUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = aQua;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		78D640ED2E7B642300A87162 /* Build configuration list for PBXProject "aQua" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				78D641112E7B642500A87162 /* Debug */,
+				78D641122E7B642500A87162 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		78D641132E7B642500A87162 /* Build configuration list for PBXNativeTarget "aQua" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				78D641142E7B642500A87162 /* Debug */,
+				78D641152E7B642500A87162 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		78D641162E7B642500A87162 /* Build configuration list for PBXNativeTarget "aQuaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				78D641172E7B642500A87162 /* Debug */,
+				78D641182E7B642500A87162 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		78D641192E7B642500A87162 /* Build configuration list for PBXNativeTarget "aQuaUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				78D6411A2E7B642500A87162 /* Debug */,
+				78D6411B2E7B642500A87162 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 78D640EA2E7B642300A87162 /* Project object */;
+}

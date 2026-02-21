@@ -10,9 +10,7 @@ import SwiftUI
 // MARK: - View Principal: Home
 
 struct aQuaHomeView: View {
-    @State private var waterConsumed: Int = 1200
-    @State private var dailyGoal: Int = 2000
-    @State private var showingCustomInput: Bool = false
+    @StateObject private var viewModel = HomeViewModel()
     
     var body: some View {
         VStack {
@@ -22,7 +20,7 @@ struct aQuaHomeView: View {
                     Spacer()
             HStack {
                 Spacer()
-                WaterProgressBarView(currentAmount: waterConsumed, goalAmount: dailyGoal)
+                WaterProgressBarView(currentAmount: viewModel.waterConsumed, goalAmount: viewModel.dailyGoal)
                     .padding(.top, 80)
                     .padding(.bottom, 80)
                 Spacer()
@@ -32,18 +30,18 @@ struct aQuaHomeView: View {
             
             AddWaterButtonsView(
                 onAddAmount: { amount in
-                    waterConsumed += amount
+                    viewModel.waterConsumed += amount
                 }, onRemoveAmount: { amount in
-                    waterConsumed -= amount
+                    viewModel.waterConsumed -= amount
                 }, onAddCustom: {
-                    showingCustomInput = true
+                    viewModel.showingCustomInput = true
                 }
             )
             Spacer()
         }
-        .sheet(isPresented: $showingCustomInput) {
-            CustomWaterInputView(isPresented: $showingCustomInput, onAdd: { amount in
-                waterConsumed += amount
+        .sheet(isPresented: $viewModel.showingCustomInput) {
+            CustomWaterInputView(isPresented: $viewModel.showingCustomInput, onAdd: { amount in
+                viewModel.waterConsumed += amount
             })
         }
     }
@@ -52,5 +50,5 @@ struct aQuaHomeView: View {
 
 #Preview {
     aQuaHomeView().preferredColorScheme(.light)
-    //    aQuaHomeView().preferredColorScheme(.dark)
+    //    aQuaHomeV/ew().preferredColorScheme(.dark)
 }

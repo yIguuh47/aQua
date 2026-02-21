@@ -21,6 +21,7 @@
 		78D641362E7B91E800A87162 /* NavigationBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D641352E7B91E800A87162 /* NavigationBarView.swift */; };
 		78D641392E7B93D900A87162 /* StaticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D641382E7B93D900A87162 /* StaticsView.swift */; };
 		78D6413C2E7B94A200A87162 /* HistoricView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78D6413B2E7B94A200A87162 /* HistoricView.swift */; };
+		F1E96D532F4A5BEA004F199A /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1E96D522F4A5BE6004F199A /* HomeViewModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -58,6 +59,7 @@
 		78D641352E7B91E800A87162 /* NavigationBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationBarView.swift; sourceTree = "<group>"; };
 		78D641382E7B93D900A87162 /* StaticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StaticsView.swift; sourceTree = "<group>"; };
 		78D6413B2E7B94A200A87162 /* HistoricView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoricView.swift; sourceTree = "<group>"; };
+		F1E96D522F4A5BE6004F199A /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -153,6 +155,7 @@
 		78D6412C2E7B704D00A87162 /* Home */ = {
 			isa = PBXGroup;
 			children = (
+				F1E96D512F4A5BD0004F199A /* ViewModel */,
 				78D6412D2E7B705900A87162 /* View */,
 				78D6411C2E7B702D00A87162 /* aQuaApp.swift */,
 			);
@@ -194,6 +197,14 @@
 				78D6413B2E7B94A200A87162 /* HistoricView.swift */,
 			);
 			path = Historic;
+			sourceTree = "<group>";
+		};
+		F1E96D512F4A5BD0004F199A /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				F1E96D522F4A5BE6004F199A /* HomeViewModel.swift */,
+			);
+			path = ViewModel;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -333,6 +344,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				78D641202E7B702D00A87162 /* aQuaApp.swift in Sources */,
+				F1E96D532F4A5BEA004F199A /* HomeViewModel.swift in Sources */,
 				78D641212E7B702D00A87162 /* aQuaHomeView.swift in Sources */,
 				78D641362E7B91E800A87162 /* NavigationBarView.swift in Sources */,
 				78D641322E7B724200A87162 /* AddWaterButtonsView.swift in Sources */,
